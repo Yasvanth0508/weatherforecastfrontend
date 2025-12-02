@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>48-Hour Forecast</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="app-header">
+      <div>
+        <div class="app-title">48-Hour Forecast</div>
+        <div class="location" id="location">--</div>
+      </div>
+    </div>
+    <div class="controls">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Enter city (e.g. Chennai)"
+      />
+      <button id="search-btn">Search</button>
+    </div>
+    <div class="status" id="status">Type a city and press Search.</div>
+    <div class="hours-wrapper">
+      <div class="hours" id="hours-container"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
